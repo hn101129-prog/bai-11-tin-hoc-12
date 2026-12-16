@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng kí thành viên</title>
+</head>
+
+<body>
+
+    <h1>ĐĂNG KÍ THÀNH VIÊN</h1>
+
+    <p>
+        Hãy đăng kí để trở thành thành viên
+        của câu lạc bộ ngoại khóa!
+    </p>
+
+    <form>
+
+        <p>
+            Họ và tên:
+            <input type="text" name="hoten">
+        </p>
+
+        <p>
+            Ngày sinh:
+            <input type="date" name="ngaysinh">
+        </p>
+
+        <p>
+            Lớp:
+            <input type="text" name="lop">
+        </p>
+
+        <p>
+            Email:
+            <input type="email" name="email">
+        </p>
+
+        <p>Giới tính:</p>
+
+        <input type="radio" name="gioitinh"
+               value="Nam"> Nam
+
+        <input type="radio" name="gioitinh"
+               value="Nu"> Nữ
+
+        <p>Câu lạc bộ muốn tham gia:</p>
+
+        <input type="checkbox" name="clb"
+               value="The thao">
+        Thể thao
+
+        <br>
+
+        <input type="checkbox" name="clb"
+               value="Nghe thuat">
+        Nghệ thuật
+
+        <p>Sở thích:</p>
+
+        <select name="sothich">
+            <option>Ca hát</option>
+            <option>Thể thao</option>
+            <option>Vẽ tranh</option>
+            <option>Nhiếp ảnh</option>
+        </select>
+
+        <p>Giới thiệu bản thân:</p>
+
+        <textarea name="gioithieu"
+                  rows="4"
+                  cols="40">
+        </textarea>
+
+        <p>
+            <input type="submit" value="Đăng kí">
+            <input type="reset" value="Nhập lại">
+        </p>
+
+    </form>
+
+</body>
+</html>
